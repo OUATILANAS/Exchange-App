@@ -33,6 +33,7 @@ public class MainActivity2 extends AppCompatActivity {
     TextView txt5;
     ImageView img1;
     ImageView img2;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -87,6 +88,7 @@ public class MainActivity2 extends AppCompatActivity {
 
 
         });
+
 
 
 
